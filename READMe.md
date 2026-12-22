@@ -12,7 +12,7 @@ The data comes from a survey on Amazon Mechanical Turk, shared through the UCI M
 1. **About 57% of coupons were accepted.** Overall, about 57% of coupons were accepted. Takeout (about 74%) and cheap-restaurant (about 71%) coupons were most likely to be accepted. Bar coupons (about 41%) were the least likely to be accepted.
 2. **Driver habit matter for bar coupons.** Bar coupons were mostly accepted by people who already go to bars often. Drivers who go more than 3 times a month accepted about 76% of the time. They were rejected more often by people who rarely or never go to bars (about 37% acceptance).
 3. **Driver habit matter for coffee house coupons.** Coffee house coupons were mostly accepted by people who already go to coffee house often (65-68% acceptance). They were more likely to be rejected by people who never go to coffee houses (only 18% acceptance).
-4. **Timing, passenger, and destination matter for coffee house coupons.** Acceptance was highest at 10AM (64%), when driving with friends or a partner (57-60% vs. 43% alone), and with no urgent destination (58% vs. 36% going home).
+4. **Timing, passenger, and destination matter for coffee house coupons.** Acceptance was highest at 10AM (63%), when driving with friends or a partner (57-60% vs. 43% alone), and with no urgent destination (58% vs. 36% going home).
 5. **Convenience and expiration window matter for coffee house coupons.** When driving home or to work, acceptance was 53% if the coffee house was on the way versus 32% with the coffee house in the opposite direction. Coupons expiring in a day had higher acceptance than 2-hour coupons (58% vs. 43%).
 
 ## Recommendations
